@@ -1,0 +1,20 @@
+.DS_Store
+**/.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.log
+
+# Secrets
+.env
+**/.env
+**/kaggle.json
+**/api key/
+
+# Large generated Kaggle artifacts
+train.csv
+test.csv
+sample_submission.csv
+submission*.csv
+oof*.csv
+oof_*.csv
+ensemble_inputs/
